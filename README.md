@@ -21,6 +21,8 @@ npm run preview
 
 ## Deploy to Vercel
 
+Live on : https://cin-llpin-checker-ochre.vercel.app
+
 Push this folder to a GitHub repository. In Vercel, import the repository and select the project directory if it is nested. Choose the Vite preset, build command `npm run build` and output directory `dist`. No environment variables or backend are required. The app runs entirely in the browser.
 
 To publish a new repository using the GitHub CLI after installing and signing in to `gh`, run these commands from this folder
